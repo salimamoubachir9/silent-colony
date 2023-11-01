@@ -4,3 +4,4 @@
 - 2023-10-28: update contract compiler
 - 2023-10-30: add collection config
 - 2023-10-30: refactor contract for gas efficiency
+- 2023-11-01: fix mint logic edge case
