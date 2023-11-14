@@ -8,3 +8,4 @@
 - 2023-11-11: fix nonce handling in mint
 - 2023-11-11: add opensea metadata fields
 - 2023-11-14: tweak gas limits in config
+- 2023-11-14: add CI workflow
