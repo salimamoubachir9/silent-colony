@@ -11,3 +11,4 @@
 - 2023-11-14: add CI workflow
 - 2023-11-14: update license headers
 - 2023-11-16: add frontend skeleton
+- 2023-11-17: tweak gas limits in config
